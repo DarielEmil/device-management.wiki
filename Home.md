@@ -3,7 +3,7 @@
 <p><strong>¿Qué es?</strong> Una plataforma corporativa para el <strong>inventario, control y trazabilidad de activos tecnológicos</strong> (portátiles, monitores, periféricos, equipos móviles y accesorios de telecomunicaciones) que se asignan a los colaboradores de una organización mediante préstamos.</p>
 </blockquote>
 <blockquote>
-<p><strong>Relacionado:</strong> <a class="internal-link" href="Arquitectura" data-href="Arquitectura">Arquitectura</a> · <a class="internal-link" href="Diagrama ER Base de datos" data-href="Diagrama ER Base de datos">Diagrama ER Base de datos</a> · <a class="internal-link" href="UI-UX" data-href="UI-UX">UI-UX</a></p>
+<p><strong>Relacionado:</strong> <a class="https://github.com/DarielEmil/device-management/wiki/Architectura" href="Arquitectura" data-href="Arquitectura">Arquitectura</a> · <a class="internal-link" href="Diagrama ER Base de datos" data-href="Diagrama ER Base de datos">Diagrama ER Base de datos</a> · <a class="internal-link" href="UI-UX" data-href="UI-UX">UI-UX</a></p>
 </blockquote>
 <hr>
 <h2 data-heading="1. Objetivos clave">1. Objetivos clave</h2>
